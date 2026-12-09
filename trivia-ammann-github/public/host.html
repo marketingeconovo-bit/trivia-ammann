@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trivia Técnica AMMANN · Presentador</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="host">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand">
+      <img src="/img/ammann-logo.svg" alt="AMMANN">
+      <span class="brand-tag">TRIVIA TÉCNICA</span>
+    </div>
+    <div class="topbar-right">
+      <span id="codePill" class="code-pill" hidden></span>
+      <span id="connDot" class="conn-dot" title="Conexión con el servidor"></span>
+      <button id="muteBtn" class="icon-btn" title="Sonido">🔊</button>
+      <button id="fsBtn" class="icon-btn" title="Pantalla completa">⛶</button>
+    </div>
+  </header>
+  <main id="app" class="host-main">
+    <div class="loading">Conectando…</div>
+  </main>
+  <div id="overlay" class="overlay" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <div id="toast" class="toast" role="status"></div>
+  <div class="hazard" aria-hidden="true"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/sound.js"></script>
+  <script src="/js/fx.js"></script>
+  <script src="/js/host.js"></script>
+</body>
+</html>
